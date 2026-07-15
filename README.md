@@ -1,2 +1,4 @@
 # paradoxysm
-Chronicles of the Infinite Dead End
+Chronicles of the Infinite Dead End 
+
+Хроники бесконечного тупика
